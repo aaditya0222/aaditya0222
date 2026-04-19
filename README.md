@@ -27,7 +27,7 @@ Welcome to my GitHub profile. I like building projects and learning by doing.
 - **WebMusicVault** — [Frontend](https://github.com/Cmnplays/WebMusicVaultFrontend) | [Backend](https://github.com/Cmnplays/WebMusicVaultBackend) | [Live](https://aaditya0222.com.np)
 
 ## 🎯 Goals
-- Learn SQL (MySQL) and Redis to improve database and caching knowledge  
+- To become a ...
 
 ## 📫 Contact
 - Email: aadityabhai20@gmail.com
