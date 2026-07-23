@@ -1,37 +1,38 @@
 # Hi there, I'm Aaditya! 👋
-
 Welcome to my GitHub profile. I like building projects and learning by doing.
 
 ## 🚀 About Me
-- 🔭 Currently learning Machine Learning (started April 2026)
-- 🌱 Learning DSA basics, web security, and improving my overall web development skills
-- 💬 Ask me about building full-stack apps using the MERN stack
-- 🎓 High school student, self-taught developer
+- 🔭 Currently learning Machine Learning and new things in development side by side.
+- 🌱 Learning whatever I can and improving my overall web development skills.
+- 💬 I can build full-stack apps using the MERN stack as per your requirements.
+- 🎓 Self-taught developer
 
 ## 🛠️ Languages and Tools
-- **Languages:** Python, JavaScript, TypeScript  
-- **Frameworks & Libraries:** React, Next.js, Node.js, Express, MongoDB, Zod  
-- **DevOps & Tools:** Git, Docker, Docker Compose, GitHub Actions, Vercel, Render, VS Code  
+- **Languages:** C, C++, Python, JavaScript, TypeScript
+- **Frameworks & Libraries:** React, Next.js, Node.js, Express
+- **DevOps & Tools:** Git, Docker, Docker Compose, GitHub Actions, Vercel, Render, VS Code
+- **Databases:** MongoDB, MySQL, Redis (in-memory)
+
+## 🎯 To Learn
+
+| Library | What it's for |
+|---|---|
+| **ws** | Raw/lightweight WebSocket library for real-time, server-to-server connections without extra overhead |
+| **Socket.io** | Real-time features (chat, live notifications, live updates) with built-in reconnection and fallback handling |
+| **Pino** | Fast, structured backend logging for production (replaces scattered `console.log`) |
+| **GraphQL** | Alternative to REST — lets the client request exactly the fields it needs in a single query |
+| **Jest** | Backend test runner and assertion library, often paired with Supertest for testing Express endpoints |
+
+## Not gonna mention status of my ML journey but i would like to say that its going good.
 
 ## ⚙️ Dev Experience
-- Built full-stack projects using MERN stack  
-- Designed and built REST APIs using Express  
-- Implemented basic authentication (JWT) and oAuth
-- Used Zod for validation in backend as well as frontend  
-- Containerized apps using Docker and Docker Compose  
-- Set up basic CI workflows using GitHub Actions  
-- Deployed applications using Vercel and Render  
-- Used AI-assisted tool (AntiGravity) to read, understand, and integrate code safely  
+- Not much real world experience, but made a song player site because I wasn't able to listen to my own songs on a friend's device or anywhere I hadn't downloaded them locally.
+- Also built a few other dummy projects that don't really serve a purpose beyond practice.
 
 ## 📂 Projects
 - **WebMusicVault** — [Frontend](https://github.com/Cmnplays/WebMusicVaultFrontend) | [Backend](https://github.com/Cmnplays/WebMusicVaultBackend) | [Live](https://aaditya0222.com.np)
 
-## 🎯 Goals
-- To become a ...
-
 ## 📫 Contact
 - Email: aadityabhai20@gmail.com
-
----
 
 Thanks for visiting!
