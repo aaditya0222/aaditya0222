@@ -9,7 +9,7 @@ Welcome to my GitHub profile. I like building projects and learning by doing.
 
 ## 🛠️ Languages and Tools
 - **Languages:** C, C++, Python, JavaScript, TypeScript
-- **Frameworks & Libraries:** React, Next.js, Node.js, Express
+- **Frameworks & Libraries:** React, Next.js, Node.js, Express, Numpy, Pandas, Matplotlib, Seaborn
 - **DevOps & Tools:** Git, Docker, Docker Compose, GitHub Actions, Vercel, Render, VS Code
 - **Databases:** MongoDB, MySQL, Redis (in-memory)
 
